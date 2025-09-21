@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+instaloader
+requests
+pytest
+python-dotenv
+yt-dlp
+httpx
