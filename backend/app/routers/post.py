@@ -1,8 +1,7 @@
 
 from fastapi import APIRouter, HTTPException
-from pydantic import BaseModel, HttpUrl
+from pydantic import BaseModel
 from app.services.downloader import download_post
-import instaloader
 
 router = APIRouter(prefix="/download", tags=["post"])
 
